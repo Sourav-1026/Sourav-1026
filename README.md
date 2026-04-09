@@ -2,6 +2,9 @@
   <img src="https://komarev.com/ghpvc/?username=sourav-1026&label=Profile%20views&color=0e75b6&style=flat" alt="sourav-1026" /> 
 </p>
 
+<img width="2000" height="600" alt="Blue and Purple Modern Explore The Future LinkedIn Article Cover Image" src="https://github.com/user-attachments/assets/9a7d81e7-7a2c-4966-85c9-d16994a5450c" />
+
+
 <h1 align="center">Hi 👋, I'm MD. OMAR FARUQUE SOURAV</h1>
 
 <h3 align="center"></h3> <!-- Designation (kept blank) -->
