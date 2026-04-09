@@ -35,7 +35,7 @@ I have learned HTML, CSS, JavaScript, Tailwind CSS, and React, and currently I a
 <h3 align="left">🌐 Connect with me:</h3>
 
 <p align="left">
-  <a href="https://linkedin.com/in/your-profile">
+  <a href="https://www.linkedin.com/in/md-omar-faruque-sourav">
     <img src="https://img.shields.io/badge/LinkedIn-0e75b6?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
   <a href="https://tiktok.com/@your-profile">
@@ -59,8 +59,8 @@ I have learned HTML, CSS, JavaScript, Tailwind CSS, and React, and currently I a
 <h3 align="left">📊 GitHub Stats:</h3>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sourav-1026&show_icons=true&theme=tokyonight" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sourav-1026&layout=compact&theme=tokyonight" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Sourav-1026&show_icons=true&theme=tokyonight" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sourav-1026&layout=compact&theme=tokyonight" />
 </p>
 
 ---
