@@ -68,5 +68,5 @@ I have learned HTML, CSS, JavaScript, Tailwind CSS, and React, and currently I a
 <h3 align="left">🔥 GitHub Streak:</h3>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=sourav-1026&theme=tokyonight" />
+  <img src="https://streak-stats.demolab.com?user=Sourav-1026&theme=tokyonight" />
 </p>
