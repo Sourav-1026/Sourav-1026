@@ -7,7 +7,7 @@
 
 <h1 align="center">Hi 👋, I'm MD. OMAR FARUQUE SOURAV</h1>
 
-<h3 align="center"></h3> <!-- Designation (kept blank) -->
+<h3 align="center">Aspiring Frontend Developer</h3> <!-- Designation (kept blank) -->
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?color=0e75b6&size=22&center=true&vCenter=true&width=500&lines=Frontend+Developer;React+%7C+Tailwind+%7C+Next.js;Learning+and+Building+Projects" />
@@ -41,12 +41,6 @@ I have learned HTML, CSS, JavaScript, Tailwind CSS, and React, and currently I a
   <a href="https://www.linkedin.com/in/md-omar-faruque-sourav">
     <img src="https://img.shields.io/badge/LinkedIn-0e75b6?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
-  <a href="https://tiktok.com/@your-profile">
-    <img src="https://img.shields.io/badge/TikTok-black?style=for-the-badge&logo=tiktok"/>
-  </a>
-  <a href="https://snapchat.com/add/your-profile">
-    <img src="https://img.shields.io/badge/Snapchat-yellow?style=for-the-badge&logo=snapchat&logoColor=black"/>
-  </a>
 </p>
 
 ---
@@ -55,15 +49,6 @@ I have learned HTML, CSS, JavaScript, Tailwind CSS, and React, and currently I a
 
 <p align="left"> 
 <img src="https://skillicons.dev/icons?i=html,css,js,tailwind,react,nextjs,figma" />
-</p>
-
----
-
-<h3 align="left">📊 GitHub Stats:</h3>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Sourav-1026&show_icons=true&theme=tokyonight" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sourav-1026&layout=compact&theme=tokyonight" />
 </p>
 
 ---
